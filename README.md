@@ -13,3 +13,5 @@ Introduction to programming 1 final project
 - Allegro documentation: [https://www.allegro.cc/manual/5/index.html](https://www.allegro.cc/manual/5/index.html)
 - GIF convert: https://ezgif.com/video-to-gif
 - For more information refer to [tutorial folder](https://github.com/yuan7122/I2P1_Final_project/tree/master/tutorial)
+
+## Pei-Chun Kuo is my project teammate.
